@@ -80,7 +80,7 @@ void Motor_RunMachine(void)
 					if(Motor.TerminalVoltage > 500)
 					{
 						Motor.DetectBEMF_Times++;
-						if(Motor.DetectBEMF_Times > 25000)
+						if(Motor.DetectBEMF_Times > 30000)
 						{
 							Motor.ForceState = 5;
 						}
@@ -125,7 +125,7 @@ void Motor_RunMachine(void)
 					{
 //						if(Motor.Slope == 0)
 //						{
-							Motor.DemagnetizationTimeCnt = 4;
+							Motor.DemagnetizationTimeCnt = 1;
 //						}
 //						else
 //						{

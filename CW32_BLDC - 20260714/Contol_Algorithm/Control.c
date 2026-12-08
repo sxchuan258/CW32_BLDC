@@ -9,13 +9,13 @@ unsigned int PID_Control(unsigned int FeedBack_Value)
 	double 				Error;
 	static double ErrorSum = 0;
 	
-	Error 	 		 = 3000 - FeedBack_Value*1.0;
+	Error 	 		 = 20500 - FeedBack_Value*1.0;
 	ErrorSum 		 = ErrorSum + Error;
-	OutPut_Value = 0.04*Error + 0.005*ErrorSum;
+	OutPut_Value = 0.001*Error + 0.0001*ErrorSum;
 	
-	if(OutPut_Value < DUTY_MIN)
+	if(OutPut_Value < 200)
 	{
-		OutPut_Value = DUTY_MIN;
+		OutPut_Value = 200;
 	}
 	else if(OutPut_Value > 2850)
 	{

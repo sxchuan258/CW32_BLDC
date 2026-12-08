@@ -71,9 +71,9 @@
 #define FORCE_RUN_STATE		(3)
 #define SENSORLESS_STATE	(4)
 
-#define DUTY_MIN (450)
-#define DUTY_MAX (500)
-#define TIME_MIN (75)
+#define DUTY_MIN (200)
+#define DUTY_MAX (300)
+#define TIME_MIN (40)
 #define TIME_MAX (200)
 
 #define PHASE_N_FACTOR      (5242) //ÉýÆµÉýÑ¹½×¶Î »»ÏàÏµÊýN  Vbus*N%
